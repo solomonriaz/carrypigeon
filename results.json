@@ -1,0 +1,506 @@
+[
+  {
+    "traffic": "light",
+    "meetings_missed": 0.0,
+    "router": "bound",
+    "in_time": 0.938,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.0,
+    "router": "direct",
+    "in_time": 0.2,
+    "passes_per_message": 0.2
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.0,
+    "router": "copy to all",
+    "in_time": 0.924,
+    "passes_per_message": 40.54
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.0,
+    "router": "8 copies",
+    "in_time": 0.718,
+    "passes_per_message": 7.84
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.0,
+    "router": "familiar",
+    "in_time": 0.621,
+    "passes_per_message": 12.43
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.0,
+    "router": "planned",
+    "in_time": 0.938,
+    "passes_per_message": 2.99
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.1,
+    "router": "bound",
+    "in_time": 0.905,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.1,
+    "router": "direct",
+    "in_time": 0.181,
+    "passes_per_message": 0.18
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.1,
+    "router": "copy to all",
+    "in_time": 0.89,
+    "passes_per_message": 37.66
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.1,
+    "router": "8 copies",
+    "in_time": 0.671,
+    "passes_per_message": 7.62
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.1,
+    "router": "familiar",
+    "in_time": 0.549,
+    "passes_per_message": 10.29
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.1,
+    "router": "planned",
+    "in_time": 0.832,
+    "passes_per_message": 2.84
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.3,
+    "router": "bound",
+    "in_time": 0.794,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.3,
+    "router": "direct",
+    "in_time": 0.141,
+    "passes_per_message": 0.14
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.3,
+    "router": "copy to all",
+    "in_time": 0.768,
+    "passes_per_message": 30.18
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.3,
+    "router": "8 copies",
+    "in_time": 0.544,
+    "passes_per_message": 7.09
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.3,
+    "router": "familiar",
+    "in_time": 0.394,
+    "passes_per_message": 7.11
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.3,
+    "router": "planned",
+    "in_time": 0.578,
+    "passes_per_message": 2.39
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.5,
+    "router": "bound",
+    "in_time": 0.554,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.5,
+    "router": "direct",
+    "in_time": 0.098,
+    "passes_per_message": 0.1
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.5,
+    "router": "copy to all",
+    "in_time": 0.518,
+    "passes_per_message": 20.16
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.5,
+    "router": "8 copies",
+    "in_time": 0.367,
+    "passes_per_message": 6.2
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.5,
+    "router": "familiar",
+    "in_time": 0.223,
+    "passes_per_message": 4.11
+  },
+  {
+    "traffic": "light",
+    "meetings_missed": 0.5,
+    "router": "planned",
+    "in_time": 0.312,
+    "passes_per_message": 1.75
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.0,
+    "router": "bound",
+    "in_time": 0.942,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.0,
+    "router": "direct",
+    "in_time": 0.22,
+    "passes_per_message": 0.22
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.0,
+    "router": "copy to all",
+    "in_time": 0.601,
+    "passes_per_message": 9.99
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.0,
+    "router": "8 copies",
+    "in_time": 0.683,
+    "passes_per_message": 7.0
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.0,
+    "router": "familiar",
+    "in_time": 0.513,
+    "passes_per_message": 6.82
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.0,
+    "router": "planned",
+    "in_time": 0.934,
+    "passes_per_message": 2.89
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.1,
+    "router": "bound",
+    "in_time": 0.913,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.1,
+    "router": "direct",
+    "in_time": 0.201,
+    "passes_per_message": 0.2
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.1,
+    "router": "copy to all",
+    "in_time": 0.55,
+    "passes_per_message": 8.9
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.1,
+    "router": "8 copies",
+    "in_time": 0.627,
+    "passes_per_message": 6.59
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.1,
+    "router": "familiar",
+    "in_time": 0.46,
+    "passes_per_message": 5.99
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.1,
+    "router": "planned",
+    "in_time": 0.825,
+    "passes_per_message": 2.76
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.3,
+    "router": "bound",
+    "in_time": 0.811,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.3,
+    "router": "direct",
+    "in_time": 0.161,
+    "passes_per_message": 0.16
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.3,
+    "router": "copy to all",
+    "in_time": 0.424,
+    "passes_per_message": 6.79
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.3,
+    "router": "8 copies",
+    "in_time": 0.488,
+    "passes_per_message": 5.62
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.3,
+    "router": "familiar",
+    "in_time": 0.341,
+    "passes_per_message": 4.36
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.3,
+    "router": "planned",
+    "in_time": 0.557,
+    "passes_per_message": 2.24
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.5,
+    "router": "bound",
+    "in_time": 0.595,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.5,
+    "router": "direct",
+    "in_time": 0.115,
+    "passes_per_message": 0.12
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.5,
+    "router": "copy to all",
+    "in_time": 0.278,
+    "passes_per_message": 4.68
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.5,
+    "router": "8 copies",
+    "in_time": 0.315,
+    "passes_per_message": 4.25
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.5,
+    "router": "familiar",
+    "in_time": 0.215,
+    "passes_per_message": 2.81
+  },
+  {
+    "traffic": "busy",
+    "meetings_missed": 0.5,
+    "router": "planned",
+    "in_time": 0.303,
+    "passes_per_message": 1.59
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.0,
+    "router": "bound",
+    "in_time": 0.943,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.0,
+    "router": "direct",
+    "in_time": 0.222,
+    "passes_per_message": 0.22
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.0,
+    "router": "copy to all",
+    "in_time": 0.366,
+    "passes_per_message": 2.74
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.0,
+    "router": "8 copies",
+    "in_time": 0.429,
+    "passes_per_message": 2.69
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.0,
+    "router": "familiar",
+    "in_time": 0.35,
+    "passes_per_message": 2.32
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.0,
+    "router": "planned",
+    "in_time": 0.686,
+    "passes_per_message": 2.01
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.1,
+    "router": "bound",
+    "in_time": 0.914,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.1,
+    "router": "direct",
+    "in_time": 0.202,
+    "passes_per_message": 0.2
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.1,
+    "router": "copy to all",
+    "in_time": 0.33,
+    "passes_per_message": 2.44
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.1,
+    "router": "8 copies",
+    "in_time": 0.382,
+    "passes_per_message": 2.41
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.1,
+    "router": "familiar",
+    "in_time": 0.314,
+    "passes_per_message": 2.06
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.1,
+    "router": "planned",
+    "in_time": 0.56,
+    "passes_per_message": 1.77
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.3,
+    "router": "bound",
+    "in_time": 0.815,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.3,
+    "router": "direct",
+    "in_time": 0.161,
+    "passes_per_message": 0.16
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.3,
+    "router": "copy to all",
+    "in_time": 0.252,
+    "passes_per_message": 1.89
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.3,
+    "router": "8 copies",
+    "in_time": 0.287,
+    "passes_per_message": 1.88
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.3,
+    "router": "familiar",
+    "in_time": 0.236,
+    "passes_per_message": 1.57
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.3,
+    "router": "planned",
+    "in_time": 0.358,
+    "passes_per_message": 1.33
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.5,
+    "router": "bound",
+    "in_time": 0.6,
+    "passes_per_message": 0
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.5,
+    "router": "direct",
+    "in_time": 0.118,
+    "passes_per_message": 0.12
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.5,
+    "router": "copy to all",
+    "in_time": 0.17,
+    "passes_per_message": 1.32
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.5,
+    "router": "8 copies",
+    "in_time": 0.187,
+    "passes_per_message": 1.32
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.5,
+    "router": "familiar",
+    "in_time": 0.16,
+    "passes_per_message": 1.06
+  },
+  {
+    "traffic": "heavy",
+    "meetings_missed": 0.5,
+    "router": "planned",
+    "in_time": 0.201,
+    "passes_per_message": 0.9
+  }
+]
