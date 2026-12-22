@@ -16,6 +16,11 @@ for router in (Epidemic(), Planned()):
 # Planned 906 2812
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Planning around known meetings delivers the most messages. direct 22%; familiar 51%; copy to all 60%; 8 copies 68%; planned 93%">
+</picture>
+
 ## Inspired by Anduril
 
 [Lattice Mesh](https://www.anduril.com/lattice/lattice-mesh) by Anduril is a decentralized network that shares data between many devices when connections are poor. I wanted to know what is left to do when there is no connection at all for most of the day. My example is a group of rescue teams in a valley without phone coverage.
