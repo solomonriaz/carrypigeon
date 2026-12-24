@@ -65,6 +65,10 @@ def simulate(router: Router, meetings: Sequence[Meeting], messages: Iterable[Mes
             continue
         room, a, b = meeting.room, meeting.a, meeting.b
         router.met(meeting)
+        for giver, taker in ((a, b), (b, a)):  # the receiver may have it already, from someone else
+            for message in list(held[giver].values()):
+                if message.target == taker and message.id in result.arrived:
+                    del held[giver][message.id]
         for giver, message, keep in router.choose(number, meeting, held):
             if room == 0:
                 break

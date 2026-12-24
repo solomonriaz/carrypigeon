@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/solomonriaz/carrypigeon/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/carrypigeon/actions/workflows/tests.yml)
 
-Two radios in a valley can talk only while they are close to each other. A message then has to be carried by someone and handed over later. This project compares five ways to decide who carries what. In a busy network, a plan made from the known meeting times delivered 93% of the messages in time. Copying everything to everyone delivered 60% and used three times as many handovers.
+Two radios in a valley can talk only while they are close to each other. A message then has to be carried by someone and handed over later. This project compares five ways to decide who carries what. In a busy network, a plan made from the known meeting times delivered 93% of the messages in time. Copying everything to everyone delivered 61% and used three times as many handovers.
 
 ```python
 from carrypigeon import Epidemic, Planned, post, simulate, valley
@@ -12,13 +12,13 @@ messages = post(people=40, count=1000, until=18 * 60, patience=6 * 60)
 for router in (Epidemic(), Planned()):
     result = simulate(router, meetings, messages)
     print(type(router).__name__, len(result.arrived), result.passes)
-# Epidemic 582 9573
+# Epidemic 594 9594
 # Planned 906 2812
 ```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
-  <img src="assets/results-light.svg" alt="Planning around known meetings delivers the most messages. direct 22%; familiar 51%; copy to all 60%; 8 copies 68%; planned 93%">
+  <img src="assets/results-light.svg" alt="Planning around known meetings delivers the most messages. direct 22%; familiar 52%; copy to all 61%; 8 copies 69%; planned 93%">
 </picture>
 
 ## Inspired by Anduril
@@ -45,9 +45,9 @@ From `results.json`, written by `python benchmark.py`. 40 people walk for 24 hou
 
 | Traffic | direct | copy to all | 8 copies | familiar | planned | possible at best |
 |---|---|---|---|---|---|---|
-| light, 100 messages | 20%, 0.2 | 92%, 40.5 | 72%, 7.8 | 62%, 12.4 | **94%**, 3.0 | 94% |
-| busy, 1,000 | 22%, 0.2 | 60%, 10.0 | 68%, 7.0 | 51%, 6.8 | **93%**, 2.9 | 94% |
-| heavy, 4,000 | 22%, 0.2 | 37%, 2.7 | 43%, 2.7 | 35%, 2.3 | **69%**, 2.0 | 94% |
+| light, 100 messages | 20%, 0.2 | 93%, 37.5 | 72%, 7.3 | 62%, 11.8 | **94%**, 3.0 | 94% |
+| busy, 1,000 | 22%, 0.2 | 61%, 10.0 | 69%, 6.6 | 52%, 6.7 | **93%**, 2.9 | 94% |
+| heavy, 4,000 | 22%, 0.2 | 37%, 2.7 | 44%, 2.7 | 35%, 2.3 | **69%**, 2.0 | 94% |
 
 "Possible at best" gives every message the whole network for itself.
 
@@ -59,8 +59,8 @@ The plan needs to know who will meet whom. Here some of the meetings do not take
 |---|---|---|---|---|
 | light | 10% | **89%** | 67% | 83% |
 | light | 50% | **52%** | 37% | 31% |
-| busy | 10% | 55% | 63% | **83%** |
-| busy | 30% | 42% | 49% | **56%** |
+| busy | 10% | 56% | 63% | **82%** |
+| busy | 30% | 43% | 49% | **56%** |
 | busy | 50% | 28% | **32%** | 30% |
 
 So the answer depends on two questions. With little traffic and unsure meetings, copy everything. With a lot of traffic and meetings you can count on, make a plan.

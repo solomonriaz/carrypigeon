@@ -113,3 +113,12 @@ def test_a_full_meeting_sends_the_second_message_another_way():
     meetings = [Meeting(1, 0, 1, 1), Meeting(5, 0, 1, 1)]
     messages = [Message(0, 0, 1, 0), Message(1, 0, 1, 0)]
     assert simulate(Planned(), meetings, messages).arrived == {0: 1, 1: 5}
+
+
+def test_nothing_is_handed_over_that_the_receiver_already_has():
+    # 2 carries message 0 and then message 1. By the time 2 meets the receiver 3, person 1 has
+    # brought message 0, so the only place in that meeting is free for message 1.
+    pairs = [(0, 2), (0, 2), (0, 1), (1, 3), (2, 3)]
+    meetings = [Meeting(time, a, b, 1) for time, (a, b) in enumerate(pairs, 1)]
+    result = simulate(Epidemic(), meetings, [Message(0, 0, 3, 0), Message(1, 0, 3, 0)])
+    assert result.arrived == {0: 4, 1: 5} and result.passes == 5
