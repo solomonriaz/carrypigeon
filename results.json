@@ -17,22 +17,22 @@
     "traffic": "light",
     "meetings_missed": 0.0,
     "router": "copy to all",
-    "in_time": 0.924,
-    "passes_per_message": 40.54
+    "in_time": 0.925,
+    "passes_per_message": 37.5
   },
   {
     "traffic": "light",
     "meetings_missed": 0.0,
     "router": "8 copies",
-    "in_time": 0.718,
-    "passes_per_message": 7.84
+    "in_time": 0.717,
+    "passes_per_message": 7.26
   },
   {
     "traffic": "light",
     "meetings_missed": 0.0,
     "router": "familiar",
     "in_time": 0.621,
-    "passes_per_message": 12.43
+    "passes_per_message": 11.77
   },
   {
     "traffic": "light",
@@ -59,22 +59,22 @@
     "traffic": "light",
     "meetings_missed": 0.1,
     "router": "copy to all",
-    "in_time": 0.89,
-    "passes_per_message": 37.66
+    "in_time": 0.892,
+    "passes_per_message": 35.36
   },
   {
     "traffic": "light",
     "meetings_missed": 0.1,
     "router": "8 copies",
     "in_time": 0.671,
-    "passes_per_message": 7.62
+    "passes_per_message": 7.18
   },
   {
     "traffic": "light",
     "meetings_missed": 0.1,
     "router": "familiar",
     "in_time": 0.549,
-    "passes_per_message": 10.29
+    "passes_per_message": 9.85
   },
   {
     "traffic": "light",
@@ -102,21 +102,21 @@
     "meetings_missed": 0.3,
     "router": "copy to all",
     "in_time": 0.768,
-    "passes_per_message": 30.18
+    "passes_per_message": 29.13
   },
   {
     "traffic": "light",
     "meetings_missed": 0.3,
     "router": "8 copies",
     "in_time": 0.544,
-    "passes_per_message": 7.09
+    "passes_per_message": 6.85
   },
   {
     "traffic": "light",
     "meetings_missed": 0.3,
     "router": "familiar",
     "in_time": 0.394,
-    "passes_per_message": 7.11
+    "passes_per_message": 6.93
   },
   {
     "traffic": "light",
@@ -143,22 +143,22 @@
     "traffic": "light",
     "meetings_missed": 0.5,
     "router": "copy to all",
-    "in_time": 0.518,
-    "passes_per_message": 20.16
+    "in_time": 0.52,
+    "passes_per_message": 19.84
   },
   {
     "traffic": "light",
     "meetings_missed": 0.5,
     "router": "8 copies",
     "in_time": 0.367,
-    "passes_per_message": 6.2
+    "passes_per_message": 6.1
   },
   {
     "traffic": "light",
     "meetings_missed": 0.5,
     "router": "familiar",
     "in_time": 0.223,
-    "passes_per_message": 4.11
+    "passes_per_message": 4.07
   },
   {
     "traffic": "light",
@@ -185,22 +185,22 @@
     "traffic": "busy",
     "meetings_missed": 0.0,
     "router": "copy to all",
-    "in_time": 0.601,
-    "passes_per_message": 9.99
+    "in_time": 0.613,
+    "passes_per_message": 9.98
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.0,
     "router": "8 copies",
-    "in_time": 0.683,
-    "passes_per_message": 7.0
+    "in_time": 0.693,
+    "passes_per_message": 6.64
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.0,
     "router": "familiar",
-    "in_time": 0.513,
-    "passes_per_message": 6.82
+    "in_time": 0.516,
+    "passes_per_message": 6.74
   },
   {
     "traffic": "busy",
@@ -227,22 +227,22 @@
     "traffic": "busy",
     "meetings_missed": 0.1,
     "router": "copy to all",
-    "in_time": 0.55,
+    "in_time": 0.561,
     "passes_per_message": 8.9
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.1,
     "router": "8 copies",
-    "in_time": 0.627,
-    "passes_per_message": 6.59
+    "in_time": 0.635,
+    "passes_per_message": 6.34
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.1,
     "router": "familiar",
-    "in_time": 0.46,
-    "passes_per_message": 5.99
+    "in_time": 0.466,
+    "passes_per_message": 5.94
   },
   {
     "traffic": "busy",
@@ -269,22 +269,22 @@
     "traffic": "busy",
     "meetings_missed": 0.3,
     "router": "copy to all",
-    "in_time": 0.424,
+    "in_time": 0.43,
     "passes_per_message": 6.79
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.3,
     "router": "8 copies",
-    "in_time": 0.488,
-    "passes_per_message": 5.62
+    "in_time": 0.493,
+    "passes_per_message": 5.52
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.3,
     "router": "familiar",
-    "in_time": 0.341,
-    "passes_per_message": 4.36
+    "in_time": 0.342,
+    "passes_per_message": 4.33
   },
   {
     "traffic": "busy",
@@ -311,22 +311,22 @@
     "traffic": "busy",
     "meetings_missed": 0.5,
     "router": "copy to all",
-    "in_time": 0.278,
+    "in_time": 0.28,
     "passes_per_message": 4.68
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.5,
     "router": "8 copies",
-    "in_time": 0.315,
-    "passes_per_message": 4.25
+    "in_time": 0.317,
+    "passes_per_message": 4.23
   },
   {
     "traffic": "busy",
     "meetings_missed": 0.5,
     "router": "familiar",
     "in_time": 0.215,
-    "passes_per_message": 2.81
+    "passes_per_message": 2.8
   },
   {
     "traffic": "busy",
@@ -353,21 +353,21 @@
     "traffic": "heavy",
     "meetings_missed": 0.0,
     "router": "copy to all",
-    "in_time": 0.366,
+    "in_time": 0.373,
     "passes_per_message": 2.74
   },
   {
     "traffic": "heavy",
     "meetings_missed": 0.0,
     "router": "8 copies",
-    "in_time": 0.429,
-    "passes_per_message": 2.69
+    "in_time": 0.44,
+    "passes_per_message": 2.68
   },
   {
     "traffic": "heavy",
     "meetings_missed": 0.0,
     "router": "familiar",
-    "in_time": 0.35,
+    "in_time": 0.354,
     "passes_per_message": 2.32
   },
   {
@@ -395,21 +395,21 @@
     "traffic": "heavy",
     "meetings_missed": 0.1,
     "router": "copy to all",
-    "in_time": 0.33,
+    "in_time": 0.334,
     "passes_per_message": 2.44
   },
   {
     "traffic": "heavy",
     "meetings_missed": 0.1,
     "router": "8 copies",
-    "in_time": 0.382,
+    "in_time": 0.389,
     "passes_per_message": 2.41
   },
   {
     "traffic": "heavy",
     "meetings_missed": 0.1,
     "router": "familiar",
-    "in_time": 0.314,
+    "in_time": 0.317,
     "passes_per_message": 2.06
   },
   {
@@ -437,22 +437,22 @@
     "traffic": "heavy",
     "meetings_missed": 0.3,
     "router": "copy to all",
-    "in_time": 0.252,
+    "in_time": 0.255,
     "passes_per_message": 1.89
   },
   {
     "traffic": "heavy",
     "meetings_missed": 0.3,
     "router": "8 copies",
-    "in_time": 0.287,
+    "in_time": 0.291,
     "passes_per_message": 1.88
   },
   {
     "traffic": "heavy",
     "meetings_missed": 0.3,
     "router": "familiar",
-    "in_time": 0.236,
-    "passes_per_message": 1.57
+    "in_time": 0.238,
+    "passes_per_message": 1.56
   },
   {
     "traffic": "heavy",
@@ -479,14 +479,14 @@
     "traffic": "heavy",
     "meetings_missed": 0.5,
     "router": "copy to all",
-    "in_time": 0.17,
+    "in_time": 0.171,
     "passes_per_message": 1.32
   },
   {
     "traffic": "heavy",
     "meetings_missed": 0.5,
     "router": "8 copies",
-    "in_time": 0.187,
+    "in_time": 0.188,
     "passes_per_message": 1.32
   },
   {
